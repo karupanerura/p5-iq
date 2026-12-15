@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/p5-iq/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/p5-iq/actions)
 # NAME
 
 iq - decrement IQ for your perl applciation
